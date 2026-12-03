@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.22.2] - 2026-12-03
+
+- Chore: bump dependencies
+
 ## [0.22.1] - 2026-11-24
 
 - Chore: bump dependencies

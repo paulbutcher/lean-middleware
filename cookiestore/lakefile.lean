@@ -15,12 +15,12 @@ an application imports, not the packages it resolves.
 -/
 package «middleware-cookiestore» where
   -- Kept in step with `middleware`; see the note in the root lakefile.
-  version := v!"0.22.1"
+  version := v!"0.22.2"
 
 require middleware from ".."
 
 require «lean-libcrypto» from git
-  "https://github.com/paulbutcher/lean-libcrypto" @ "v0.3.0"
+  "https://github.com/paulbutcher/lean-libcrypto" @ "v0.4.0"
 
 require leancrypto from git
   "https://github.com/paulbutcher/leancrypto" @ "v0.5.0"
